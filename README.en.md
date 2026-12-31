@@ -12,38 +12,42 @@
   <a href="https://github.com/nevxrbtw/Fiend-Client/issues/new/choose">Feedback</a>
 </p>
 
-## Fiend Client
+## Fiend Client · Minecraft Java PvP client
 
-A Windows x64 client for Minecraft Java Edition. Pick individual item textures, draw your own in a pixel editor and arrange your HUD in game.
-
-**Get started** · [Download FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe), select a version and launch the game. Press <kbd>Right Shift</kbd> → **Custom RP**. If the HUD editor opens first, select **Mods**.
-
-## Custom RP
-
-Choose a talisman and click **Применить** (Apply). To change a few pixels, open the selected texture with **В студию** (Studio).
-
-![Talisman collection](docs/media/totem-1060.png)
+Draw a crosshair, track armor and shield status, and keep the center of your screen clear during fights. Fiend brings a Windows x64 launcher, mod menu, HUD editor and settings profiles together.
 
 <p align="center">
-  <a href="docs/media/sword-1060.png"><img src="docs/media/sword-1060.png" width="49%" alt="Swords"></a>
-  <a href="docs/media/studio-1060.png"><img src="docs/media/studio-1060.png" width="49%" alt="Studio"></a>
+  <a href="docs/media/mods-menu.png"><img src="docs/media/mods-menu.png" width="49%" alt="Fiend · Mods"></a>
+  <a href="docs/media/hud-editor.png"><img src="docs/media/hud-editor.png" width="49%" alt="Fiend · HUD Editor"></a>
 </p>
+<p align="center"><sub>Mod menu and HUD editor illustrations from the in-game guide. Counter values are examples.</sub></p>
 
-| Feature | Location | Options |
-| --- | --- | --- |
-| Textures | Custom RP | Combine swords, armor, items and effects |
-| Studio | Custom RP → В студию | Mirror, fill, sample colors and undo strokes |
-| HUD | Edit HUD | Position widgets in game |
-| Aspect Ratio | Mods → Visuals | Smoothly switch between 16:9, 16:10, 4:3 and 5:4 |
-| Resolution | Custom RP → Оптимизация | Keep original textures or set a size limit |
+## Before your first match
+
+1. [Download FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe), select a version and launch the game.
+2. Press <kbd>Right Shift</kbd> → **Mods**. Search for `Crosshair` and try a design against both bright and dark backgrounds.
+3. Open **Edit HUD**. Put FPS and ping in a corner and move armor and effect timers closer to the hotbar.
+4. Check sprint and zoom bindings in **Keybinds**. Use **Profiles** for different layouts.
+
+[Set up your PvP layout →](docs/guide.en.md)
+
+## Features
+
+| Area | Controls |
+| --- | --- |
+| Crosshair and hitboxes | Draw your own crosshair, customize entity hitbox visuals and highlight blocks. |
+| Combat HUD | Monitor armor, shield status and effect timers. Display FPS, ping, CPS and keystrokes. |
+| Visibility | Lower your shield, adjust fire height and opacity, and configure zoom. |
+| Controls | Assign shortcuts, favorite frequently used mods and switch profiles. |
+| Aspect Ratio | Transition between 16:9, 16:10, 4:3 and 5:4 while preserving HUD and menu proportions. |
+| Performance | Tune Sodium graphics settings. The 26.2 profile also includes Lithium, FerriteCore and EntityCulling. |
+| [Custom RP](docs/custom-rp.en.md) | Select individual textures or draw your own in Studio. |
 
 ## Compatibility
 
-| Minecraft | Custom RP support |
-| --- | --- |
-| **1.21.11 · 26.1 · 26.2 · 26.3 · 26.4** | Full catalog including individual talismans, sky, glow and resolution controls |
-| **1.21.1** | Resource pack mode with a shared totem texture. No sky, glow or resolution controls |
-| **1.8.9** | Swords, diamond armor, selected items, fire, world, glint, inventory and studio |
+**Windows x64** · Minecraft Java **1.8.9 · 1.21.1 · 1.21.11 · 26.1 · 26.2 · 26.3 · 26.4**
+
+Module examples are based on the 26.2 profile. Availability and names vary by version. Check server rules for visual mods and zoom before joining a match.
 
 ## Resources
 
