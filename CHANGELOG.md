@@ -2,6 +2,10 @@
 
 # История выпусков
 
+## [v2.16.1-fiend.3](https://github.com/nevxrbtw/Fiend-Client/releases/tag/v2.16.1-fiend.3) · Имя клиента при подключении
+
+При входе на сервер клиент передаёт `fiendclient (fabric)` на современных версиях Fabric и `fiendclient` на 1.8.9 с Fabric. После установки обновления полностью перезапусти лаунчер и игру.
+
 ## [v2.16.1-fiend.2](https://github.com/nevxrbtw/Fiend-Client/releases/tag/v2.16.1-fiend.2) · Обновление Custom RP
 
 - У категорий появились контурные значки и разделители. Подкатегории в узком окне переносятся на вторую строку.
