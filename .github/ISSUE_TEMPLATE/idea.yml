@@ -1,0 +1,24 @@
+name: Предложение / Feature request
+description: Идея для клиента или лаунчера / Suggest an improvement
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел / Area
+      options: ["Launcher", "ClickGUI", "Custom RP", "HUD", "Aspect Ratio", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Какая задача у игрока? / What do you want to do?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Как это должно работать? / How should it work?
+    validations:
+      required: true

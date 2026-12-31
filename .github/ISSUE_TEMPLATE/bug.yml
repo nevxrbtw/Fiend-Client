@@ -1,0 +1,40 @@
+name: Ошибка / Bug report
+description: Что пошло не так и как это повторить / Steps to reproduce
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Не публикуй данные аккаунта и полные логи. Remove private data before posting."
+  - type: input
+    id: release
+    attributes:
+      label: Версия Fiend Client / Release
+      placeholder: v2.16.1-fiend.2
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Minecraft
+      options: ["1.8.9", "1.21.1", "1.21.11", "26.1", "26.2", "26.3", "26.4", "Launcher"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги / Steps to reproduce
+      placeholder: "1. Открываю Custom RP…"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Ожидаемый и фактический результат / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Дополнительно / Extra details
+      description: Windows, GPU, GUI scale, screenshots, short sanitized error message.

@@ -1,27 +1,59 @@
-# Fiend Client
+<p align="center"><img src="docs/media/fiend.svg" width="100%" alt="Fiend Client · Minecraft Java Edition · Windows x64"></p>
 
-Клиент для Windows x64 с настройкой интерфейса и внешнего вида игры.
+<p align="center">
+  <a href="https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe"><img src="docs/media/ru-0.svg" height="42" alt="Скачать для Windows"></a>
+  <a href="https://github.com/nevxrbtw/Fiend-Client/releases"><img src="docs/media/ru-1.svg" height="42" alt="Все версии"></a>
+  <a href="docs/guide.md"><img src="docs/media/ru-2.svg" height="42" alt="Руководство"></a>
+</p>
 
-[Скачать FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe) · [Все релизы](https://github.com/nevxrbtw/Fiend-Client/releases)
+<p align="center">
+  <b>Русский</b> · <a href="README.en.md">English</a> &nbsp; / &nbsp;
+  <a href="https://github.com/nevxrbtw/Fiend-Client/releases/latest">Последний релиз</a> &nbsp; / &nbsp;
+  <a href="https://github.com/nevxrbtw/Fiend-Client/issues/new/choose">Обратная связь</a>
+</p>
+
+## Fiend Client
+
+Клиент для Minecraft Java Edition под Windows x64. Выбирай текстуры отдельных предметов, рисуй свои в пиксельной студии и настраивай HUD прямо в игре.
+
+**Первый запуск** · [Скачай FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe), выбери версию в лаунчере и запусти игру. Нажми <kbd>Right Shift</kbd> → **Custom RP**. Если открылся редактор HUD, нажми **Mods**.
 
 ## Custom RP
 
-Открой ClickGUI правым Shift и выбери **Custom RP** в разделе персонализации. Если открывается редактор HUD, сначала нажми **Mods**.
+Выбери талисман и нажми **Применить**. Хочешь поменять только пару пикселей? Открой выбранную текстуру кнопкой **В студию**.
 
-- Выбери категорию и нажми карточку. Повторный клик снимает выбор.
-- Нажми **Применить**, чтобы обновить ресурсы. Звёздочка означает, что есть изменения.
-- Для собственного рисунка открой **Студию**. Есть карандаш, ластик, заливка, пипетка, зеркало и отмена.
-- В разделе **Оптимизация** можно ограничить разрешение текстур до 64, 32, 16 или 8 пикселей.
+![Каталог талисманов](docs/media/totem-1060.png)
 
-### Версии
+<p align="center">
+  <a href="docs/media/sword-1060.png"><img src="docs/media/sword-1060.png" width="49%" alt="Мечи"></a>
+  <a href="docs/media/studio-1060.png"><img src="docs/media/studio-1060.png" width="49%" alt="Студия"></a>
+</p>
 
-На 1.21.11 и 26.1–26.4 доступны индивидуальные талисманы, броня, предметы, эффекты, небо и интерфейс.
-На 1.21.1 и 1.8.9 используется обычный ресурс-пак. Индивидуальные талисманы, небо, свечение и оптимизация недоступны. На 1.8.9 доступна часть предметов и алмазная броня.
+| Что настроить | Где открыть | Что можно сделать |
+| --- | --- | --- |
+| [Текстуры](docs/guide.md#textures) | Custom RP | Собрать набор из отдельных мечей, брони, предметов и эффектов |
+| [Студия](docs/guide.md#studio) | Custom RP → В студию | Рисовать с зеркалом, брать цвет пипеткой, заливать области |
+| [HUD](docs/guide.md#hud) | Edit HUD | Расставить виджеты и проверить, как они выглядят в игре |
+| [Пропорции мира](docs/guide.md#aspect) | Mods → Visuals → Aspect Ratio | Плавно переключаться между 16:9, 16:10, 4:3 и 5:4 |
+| [Разрешение](docs/guide.md#quality) | Custom RP → Оптимизация | Выбрать исходное качество или ограничить размер текстур |
 
-### Aspect Ratio
+## Совместимость
 
-В **Mods → Visuals → Aspect Ratio** доступны 16:9, 16:10, 4:3 и 5:4. Проекция мира меняется плавно, интерфейс сохраняет исходные пропорции.
+| Minecraft | Возможности Custom RP |
+| --- | --- |
+| **26.1 · 26.2 · 26.3 · 26.4** | Полный каталог, индивидуальные талисманы, небо, свечение и оптимизация |
+| **1.21.11** | Полный каталог и студия |
+| **1.21.1** | Замена через ресурс-пак. Общая текстура тотема, без неба, свечения и оптимизации |
+| **1.8.9** | Мечи, алмазная броня, часть предметов, огонь, мир, блеск чар, инвентарь и студия |
 
-### Лицензии
+## Помощь и разработка
 
-Исходники лаунчера и уведомления об авторских правах прилагаются к релизу в архиве Fiend-Source.zip. Лаунчер распространяется по GPL-3.0-only. Дополнительные материалы Custom RP предоставлены отдельно на условиях их правообладателей. Авторы исходного модуля — cergif и warners.
+- [Установка, обновление и проверка файла](docs/install.md)
+- [Частые вопросы](docs/faq.md) · [Сообщить об ошибке](https://github.com/nevxrbtw/Fiend-Client/issues/new?template=bug.yml) · [Предложить функцию](https://github.com/nevxrbtw/Fiend-Client/issues/new?template=idea.yml)
+- [Что изменилось](CHANGELOG.md) · [Как помочь](CONTRIBUTING.md) · [Сборка из исходников](docs/build.md)
+
+Исходники лаунчера и уведомления об авторских правах находятся в [Fiend-Source.zip](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/Fiend-Source.zip). Лаунчер распространяется по GPL-3.0-only. У материалов Custom RP отдельные условия. Авторы исходного модуля — cergif и warners.
+
+---
+
+<sub>Fiend Client — независимый проект. Не связан с Mojang или Microsoft.</sub>
