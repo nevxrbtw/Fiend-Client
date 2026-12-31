@@ -5,7 +5,7 @@
 1. Open the [latest release](https://github.com/nevxrbtw/Fiend-Client/releases/latest) and download **FiendClient.exe**. The automatic source archives contain documentation. For a buildable source bundle, choose **Fiend-Source.zip**.
 2. To check the download, run `Get-FileHash .\FiendClient.exe -Algorithm SHA256` in PowerShell and compare the hash with **SHA256SUMS.txt** from the same release.
 3. Launch the client, choose a Minecraft version and enter a world. Press **Right Shift**. Select **Mods** if the HUD editor opens first.
-4. To update later, close the game and launcher before replacing the EXE.
+4. If you have fiend.3 or earlier, replace the EXE manually once. Starting with fiend.4, the launcher checks GitHub on startup and downloads newer stable builds automatically by default. Keep the launcher in a writable folder. Wait for the download to finish, then restart the launcher. Signed updates are checked against the embedded public key and the SHA-256 digest before installation.
 
 ## PvP setup
 

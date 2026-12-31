@@ -22,6 +22,8 @@
 </p>
 <p align="center"><sub>Меню модов и редактор HUD из подсказок клиента. Значения счётчиков приведены для примера.</sub></p>
 
+**Автообновление** · Начиная с fiend.4 лаунчер проверяет обновления при запуске. [Как перейти со старой версии](docs/install.md#updates).
+
 ## Настройка перед первым матчем
 
 1. [Скачай FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe), выбери версию в лаунчере и запусти игру.

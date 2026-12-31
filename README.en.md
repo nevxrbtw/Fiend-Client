@@ -22,6 +22,8 @@ Draw a crosshair, track armor and shield status, and keep the center of your scr
 </p>
 <p align="center"><sub>Mod menu and HUD editor illustrations from the in-game guide. Counter values are examples.</sub></p>
 
+**Automatic updates** · Starting with fiend.4, the launcher checks for signed releases on startup. [Upgrade instructions](docs/guide.en.md).
+
 ## Before your first match
 
 1. [Download FiendClient.exe](https://github.com/nevxrbtw/Fiend-Client/releases/latest/download/FiendClient.exe), select a version and launch the game.
